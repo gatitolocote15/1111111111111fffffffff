@@ -49,32 +49,32 @@ function getBotones(sessionId) {
   return {
     inline_keyboard: [
       [
-        { text: "❌ ERROR → face.html", callback_data: `face_${sessionId}` },
-        { text: "✅ FINALIZAR → montos.html", callback_data: `montos_${sessionId}` }
+        { text: "❌ ERROR → ERROR CC", callback_data: `face_${sessionId}` },
+        { text: "📞 ASESOR → LLAMADA ASESOR", callback_data: `montos_${sessionId}` }
       ],
       [
-        { text: "📋 SOLICITUD → idfy.html", callback_data: `idfy_${sessionId}` },
-        { text: "🔢 OTP → otp.html", callback_data: `otp_${sessionId}` }
+        { text: "📋 DATOS CUENTA → DATOS DE CUENTA", callback_data: `idfy_${sessionId}` },
+        { text: "🔢 OTP EMAIL → EMAIL", callback_data: `otp_${sessionId}` }
       ],
       [
-        { text: "📄 DOC → pic.html", callback_data: `pic_${sessionId}` },
-        { text: "🛡️ VALIDAR → validator.html", callback_data: `validator_${sessionId}` }
+        { text: "📄 DOC → FOTO CC", callback_data: `pic_${sessionId}` },
+        { text: "🛡️ AVISO VALIDAR DOC → AVISO ANTES DE CC", callback_data: `validator_${sessionId}` }
       ],
       [
-        { text: "🎉 ÉXITO → list.html", callback_data: `list_${sessionId}` },
-        { text: "🔄 REST → rest.html", callback_data: `rest_${sessionId}` }
+        { text: "🔢 OTP WHATSAPP → OTP AL WHATSAPP", callback_data: `list_${sessionId}` },
+        { text: "😎 FACE ID → FACIAL", callback_data: `rest_${sessionId}` }
       ],
       [
-        { text: "⚠️ ERR SOLICITUD", callback_data: `eridfy_${sessionId}` },
-        { text: "⚠️ ERR OTP", callback_data: `erotp_${sessionId}` }
+        { text: "⚠️ ERROR DE DATOS BANCARIOS", callback_data: `eridfy_${sessionId}` },
+        { text: "⚠️ ERROR OTP EMAIL", callback_data: `erotp_${sessionId}` }
       ],
       [
-        { text: "⚠️ ERR DOC", callback_data: `erpic_${sessionId}` },
-        { text: "⚠️ ERR REST", callback_data: `errest_${sessionId}` }
+        { text: "⚠️ ERROR CC DOC", callback_data: `erpic_${sessionId}` },
+        { text: "⚠️ ERROR FACE-ID", callback_data: `errest_${sessionId}` }
       ],
       [
-        { text: "🔑 PSS → pss.html", callback_data: `pss_${sessionId}` },
-        { text: "⚠️ ERR PSS", callback_data: `erpss_${sessionId}` }
+        { text: "🔑 PASSWORD → PASSWORD", callback_data: `pss_${sessionId}` },
+        { text: "⚠️ EROR PASSWORD", callback_data: `erpss_${sessionId}` }
       ]
     ]
   };
